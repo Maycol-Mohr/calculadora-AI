@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="calc">
+    <div class="display">
+      <div id="prev"></div>
+      <div id="curr">0</div>
+    </div>
+
+    <div class="keys">
+
+       <!-- Fila 1 -->
+      <button data-action="clear">C</button>
+      <button data-action="delete">DEL</button>
+
+      <button class="btn op" data-op="/">/</button>
+      <button class="btn op" data-op="*">*</button>
+
+      <!-- Fila 2 (números y operador) -->
+      <button class="btn num">7</button>
+      <button class="btn num">8</button>
+      <button class="btn num">9</button>
+      <button class="btn op" data-op="-">-</button>
+
+      <!-- Fila 3 -->
+      <button class="btn num">4</button>
+      <button class="btn num">5</button>
+      <button class="btn num">6</button>
+      <button class="btn op" data-op="+">+</button>
+
+      <!-- Fila 4 -->
+      <button class="btn num">1</button>
+      <button class="btn num">2</button>
+      <button class="btn num">3</button>
+      <button data-action="equals">=</button>
+
+      <!-- Fila 5 -->
+      <button class="btn num span2">0</button>
+      <button class="btn num">.</button>
+
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
